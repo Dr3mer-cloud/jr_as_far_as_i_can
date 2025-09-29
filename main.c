@@ -184,8 +184,7 @@ int main(int argc, char **argv) {
         return -1;
       }
     }
-    temp_n = sqrt(cnt);
-    if ((long int)(cnt) != temp_n * temp_n) {
+    if (cnt != n * n) {
       fprintf(stderr, "Matrix wasn't formed properly\n");
       return -1;
     }
